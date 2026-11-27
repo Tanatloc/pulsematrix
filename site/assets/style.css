@@ -343,3 +343,19 @@ details.more summary { cursor: pointer; color: var(--ink-2); font-size: 14.5px; 
 
 /* ---------- motion */
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .btn:hover { transition: none; transform: none; } }
+
+/* ---------- how it works: three steps in a row (PulseMatrix site) */
+.flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: f; }
+.flow li { counter-increment: f; position: relative; padding: 26px 24px 24px;
+  background: var(--fill) padding-box, var(--frame) border-box; border: 1px solid transparent; border-radius: var(--radius); box-shadow: var(--shadow); }
+.flow li::before { content: counter(f, decimal-leading-zero); position: absolute; top: 24px; right: 22px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; color: var(--ink-3); }
+.flow li + li::after { content: ''; position: absolute; left: -13px; top: 46px; width: 10px; height: 10px; border-top: 1.5px solid var(--ink-3); border-right: 1.5px solid var(--ink-3); transform: rotate(45deg); }
+.flow .ico { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line-2); background: var(--surface-2); color: var(--ink-2); margin-bottom: 18px; }
+.flow li:last-child .ico { color: var(--accent); border-color: rgba(255, 59, 79, .35); background: var(--accent-soft); }
+.flow .ico svg { width: 20px; height: 20px; }
+.flow b { display: block; font-size: 19px; letter-spacing: -.025em; margin-bottom: 6px; }
+.flow p { margin: 0; color: var(--ink-2); font-size: 15px; }
+@media (max-width: 860px) {
+  .flow { grid-template-columns: 1fr; }
+  .flow li + li::after { left: 40px; top: -12px; transform: rotate(135deg); }
+}
