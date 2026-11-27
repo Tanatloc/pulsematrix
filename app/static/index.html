@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050506">
+<meta name="referrer" content="no-referrer">
+<title>PulseMatrix</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/static/vendor/uPlot.min.css">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/theme.css">
+<link rel="stylesheet" href="/static/light.css">
+<script>
+/* theme before first paint: "dark" (default), "light" or "auto" (follow the phone) */
+(function () {
+  var t = localStorage.getItem("pulse-theme") || "dark";
+  var light = t === "light" || (t === "auto" && matchMedia("(prefers-color-scheme: light)").matches);
+  document.documentElement.dataset.theme = light ? "light" : "dark";
+  document.querySelector('meta[name="theme-color"]').content = light ? "#f4f4f2" : "#050506";
+})();
+</script>
+<link rel="preload" href="/static/vendor/fonts/Geist-Regular.otf" as="font" type="font/otf" crossorigin>
+</head>
+<body>
+<header class="topbar">
+  <a href="/" class="brand" data-link>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17h7l3-8 5 16 4-11 2 3h7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>PulseMatrix</span>
+  </a>
+  <nav>
+    <a href="/" data-link data-nav="today">Today</a>
+    <a href="/activities" data-link data-nav="activities">Activities</a>
+    <a href="/health" data-link data-nav="health">Health</a>
+    <a href="/training" data-link data-nav="training">Training</a>
+    <a href="/settings" data-link data-nav="settings" class="gear" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
+  </nav>
+</header>
+<main id="view"></main>
+<nav class="tabbar">
+  <a href="/" data-link data-nav="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Today</span></a>
+  <a href="/activities" data-link data-nav="activities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg><span>Activities</span></a>
+  <a href="/health" data-link data-nav="health"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span>Health</span></a>
+  <a href="/training" data-link data-nav="training"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 16v-4M11 16V8M16 16v-6M21 16V5"/></svg><span>Training</span></a>
+</nav>
+<script src="/static/vendor/leaflet.js"></script>
+<script src="/static/vendor/uPlot.iife.min.js"></script>
+<script src="/static/health.js"></script>
+<script src="/static/training.js"></script>
+<script src="/static/strength.js"></script>
+<script src="/static/today.js"></script>
+<script src="/static/metric.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

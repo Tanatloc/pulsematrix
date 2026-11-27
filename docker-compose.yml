@@ -1,0 +1,33 @@
+# PulseMatrix: `docker compose up -d` and open http://<this machine>:8770
+# With HTTPS (for a port forward): set PULSE_DOMAIN in .env and run `docker compose --profile https up -d`
+services:
+  pulsematrix:
+    build: .
+    container_name: ${PULSE_CONTAINER:-pulsematrix}
+    restart: unless-stopped
+    ports:
+      - "${PULSE_BIND:-0.0.0.0}:${PULSE_PORT:-8770}:8770"
+    environment:
+      - PULSE_TZ=${PULSE_TZ:-Europe/Brussels}
+    volumes:
+      - ${PULSE_DATA_DIR:-pulsematrix-data}:/data
+
+  caddy:
+    image: caddy:2
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on: [pulsematrix]
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - PULSE_DOMAIN=${PULSE_DOMAIN:-}  # e.g. pulse.example.org, set in .env
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  pulsematrix-data:
+  caddy-data:
+  caddy-config:

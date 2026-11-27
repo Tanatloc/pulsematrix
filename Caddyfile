@@ -1,0 +1,6 @@
+# HTTPS for PulseMatrix, used by `docker compose --profile https up -d`.
+# Caddy gets a free certificate from Let's Encrypt for PULSE_DOMAIN and renews it by itself.
+{$PULSE_DOMAIN} {
+	encode gzip
+	reverse_proxy pulsematrix:8770
+}

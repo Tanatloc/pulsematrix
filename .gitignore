@@ -1,0 +1,8 @@
+.venv/
+data/
+__pycache__/
+
+# never public: personal notes and an old private helper app
+PRIVATE.md
+tools/pulsesync/
+site/.wrangler/

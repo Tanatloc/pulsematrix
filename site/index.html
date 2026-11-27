@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PulseMatrix · Your watch data. Not their cloud.</title>
+<meta name="description" content="PulseMatrix turns what your watch records into readiness, training load, VO2 max, sleep and records, on your own phone or your own server. No watch-maker account, no trackers. Open source.">
+<meta name="theme-color" content="#050506">
+<meta property="og:title" content="PulseMatrix · Your watch data. Not their cloud.">
+<meta property="og:description" content="Readiness, training load, VO2 max, sleep and records from your watch, on your own phone or your own server. No watch-maker account, no trackers. Open source.">
+<meta property="og:image" content="/assets/og.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Geist-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="PulseMatrix, home">
+      <span class="logo-mark"><svg viewBox="56 96 416 352" aria-hidden="true"><defs><radialGradient id="pg"><stop offset="0" stop-color="#ff3b4f" stop-opacity=".6"/><stop offset="1" stop-color="#ff3b4f" stop-opacity="0"/></radialGradient></defs><circle cx="428" cy="272" r="78" fill="url(#pg)"/><path d="M84 272h92l38-100 62 196 50-140 26 44h76" fill="none" stroke="#f5f5f7" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><circle cx="428" cy="272" r="24" fill="#ff3b4f"/></svg></span>
+      PulseMatrix
+    </a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="#your-data">Your data</a>
+      <a href="#features">Features</a>
+      <a href="#watches">Watches</a>
+      <a href="#host">Host it yourself</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-small" href="#host">Get started</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Watch companion · Android and your own server</span>
+        <h1>Your watch data.<br><span class="dim">Not their cloud.</span></h1>
+        <p class="lead">PulseMatrix reads what your watch records, from runs and sleep to heart rate, HRV and stress, and turns it into readiness, training load, VO2 max and records. On your own phone or your own server. No watch-maker account, no trackers.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#host">Host it yourself</a>
+          <a class="btn" href="#android">The Android app</a>
+        </div>
+        <ul class="tags" aria-label="Highlights">
+          <li class="on">No watch-maker account</li>
+          <li>No trackers</li>
+          <li>Open source</li>
+          <li>Works offline</li>
+        </ul>
+      </div>
+      <div aria-hidden="true">
+        <div class="mock-grid" style="grid-template-columns:1fr 1fr">
+          <div class="mock">
+            <span class="mono">Readiness</span>
+            <div class="ring">
+              <svg viewBox="0 0 128 128"><circle cx="64" cy="64" r="54" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/><circle cx="64" cy="64" r="54" fill="none" stroke="#2fbf71" stroke-width="10" stroke-linecap="round" stroke-dasharray="264.5 339.3"/></svg>
+              <b>78</b>
+            </div>
+            <p class="sub">Well rested. A good day for intervals.</p>
+          </div>
+          <div class="mock">
+            <span class="mono">Sleep</span>
+            <div class="big">7:42<small>h</small></div>
+            <div class="stage-bar"><span style="flex:14;background:#a855f7"></span><span style="flex:49;background:#3d8bfd"></span><span style="flex:24;background:#4cc3ff"></span><span style="flex:4;background:#f5a524"></span></div>
+            <div class="key"><span><i style="background:#a855f7"></i>Deep</span><span><i style="background:#3d8bfd"></i>Light</span><span><i style="background:#4cc3ff"></i>REM</span></div>
+          </div>
+          <div class="mock" style="grid-column:span 2">
+            <span class="mono">HRV · last 14 nights</span>
+            <div style="display:flex;align-items:baseline;gap:10px"><div class="big">67<small>ms</small></div><span class="pill ok">Balanced</span></div>
+            <svg viewBox="0 0 280 70" preserveAspectRatio="none" style="height:76px;margin-top:12px"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fbf71" stop-opacity=".28"/><stop offset="1" stop-color="#2fbf71" stop-opacity="0"/></linearGradient></defs><path d="M0.0 54.3 L21.5 44.7 L43.1 64.0 L64.6 35.0 L86.2 25.3 L107.7 38.2 L129.2 28.6 L150.8 18.9 L172.3 31.8 L193.8 22.1 L215.4 9.2 L236.9 25.3 L258.5 15.7 L280.0 6.0 L280 70 L0 70 Z" fill="url(#hg)"/><path d="M0.0 54.3 L21.5 44.7 L43.1 64.0 L64.6 35.0 L86.2 25.3 L107.7 38.2 L129.2 28.6 L150.8 18.9 L172.3 31.8 L193.8 22.1 L215.4 9.2 L236.9 25.3 L258.5 15.7 L280.0 6.0" fill="none" stroke="#2fbf71" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+          </div>
+          <div class="mock">
+            <span class="mono">Training load</span>
+            <svg viewBox="0 0 140 70" style="height:70px"><g fill="#3d8bfd"><rect x="2" y="38" width="14" height="32" rx="3"/><rect x="22" y="22" width="14" height="48" rx="3"/><rect x="42" y="50" width="14" height="20" rx="3" fill-opacity=".45"/><rect x="62" y="14" width="14" height="56" rx="3"/><rect x="82" y="44" width="14" height="26" rx="3"/><rect x="102" y="60" width="14" height="10" rx="3" fill-opacity=".45"/><rect x="122" y="30" width="14" height="40" rx="3"/></g></svg>
+            <p class="sub">Productive · 412 this week</p>
+          </div>
+          <div class="mock">
+            <span class="mono">VO2 max</span>
+            <div class="big">48.9</div>
+            <p class="sub">Up 1.8 in 10 weeks</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><span class="eyebrow">Cloud accounts</span><b>0</b><span>no watch-maker app or account needed</span></div>
+      <div class="stat"><span class="eyebrow">Trackers</span><b>0</b><span>no ads, no analytics, no telemetry</span></div>
+      <div class="stat"><span class="eyebrow">Where it runs</span><b>2</b><span>your phone, or your own server</span></div>
+      <div class="stat"><span class="eyebrow">Licence</span><b>AGPL</b><span>open source, app and server</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="your-data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow accent">Your data, your choice</span>
+        <h2>Your heart rate is nobody's business</h2>
+        <p>A watch knows when you sleep, how stressed you are and where you run. PulseMatrix keeps that where you decide, and calculates everything there.</p>
+      </div>
+      <div class="choices">
+        <div class="choice pick">
+          <span class="flag">Simplest</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+          <h3>On your phone</h3>
+          <p class="sub">No server, no account</p>
+          <p>The app pairs with your watch and runs PulseMatrix inside the phone itself. Your data never leaves it.</p>
+          <ul class="ticks">
+            <li>Nothing to set up</li>
+            <li>Works fully offline</li>
+            <li>Save a backup whenever you like</li>
+          </ul>
+        </div>
+        <div class="choice">
+          <span class="flag plain">Docker</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+          <h3>Your own server</h3>
+          <p class="sub">Your history, safe off the phone</p>
+          <p>Run PulseMatrix on a home server, NAS or Raspberry Pi. The app sends your watch data there, and you can open it in any browser.</p>
+          <ul class="ticks">
+            <li>Big screen in the browser</li>
+            <li>Accounts for family and friends</li>
+            <li>Original watch files kept</li>
+          </ul>
+        </div>
+        <div class="choice">
+          <span class="flag plain">Later</span>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z"/></svg></span>
+          <h3>PulseMatrix cloud</h3>
+          <p class="sub">Coming later</p>
+          <p>For people without a server: a hosted PulseMatrix in the EU. Not available yet; the phone and your own server work today.</p>
+          <ul class="ticks">
+            <li>Same app, no server to run</li>
+            <li>Stored in the EU</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block band" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What you get</span>
+        <h2>The pages you know from the big fitness apps</h2>
+        <p>Without the subscription and without the cloud. Pages for things your watch doesn't measure are simply left out.</p>
+      </div>
+      <dl class="plain-list">
+        <div><dt>Morning brief</dt><dd>How you slept, your readiness and what kind of training today is good for, the moment you wake up.</dd></div>
+        <div><dt>Training</dt><dd>Training load and status, readiness, VO2 max, race predictions and heart-rate zones, calculated on your own data.</dd></div>
+        <div><dt>Sleep and recovery</dt><dd>Sleep stages, HRV, resting heart rate, stress and Energy. Watches without a stress sensor get an estimate from heart rate.</dd></div>
+        <div><dt>Activities</dt><dd>Every run, ride, swim and walk with its map, laps, pace, heart rate and power charts. Map tiles come through your server.</dd></div>
+        <div><dt>Records and milestones</dt><dd>Your best efforts across every sport and health metric, plus round-number milestones as you pass them.</dd></div>
+        <div><dt>Strength</dt><dd>Sets logged on your watch show up by themselves. Or log them in PulseMatrix, or bring them in from Hevy.</dd></div>
+        <div><dt>Calories</dt><dd>Active and resting energy per day, counted the way the watch makers do it.</dd></div>
+        <div><dt>Your old history</dt><dd>Import the export from your watch maker's account, so your years of data come along when you leave.</dd></div>
+      </dl>
+
+      <div class="mock-grid" style="margin-top:44px" aria-hidden="true">
+        <div class="mock wide">
+          <span class="mono">Heart rate · last night</span>
+          <div style="display:flex;align-items:baseline;gap:10px"><div class="big">47<small>bpm resting</small></div></div>
+          <svg viewBox="0 0 280 70" preserveAspectRatio="none" style="height:90px;margin-top:12px"><defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d4f" stop-opacity=".25"/><stop offset="1" stop-color="#ff4d4f" stop-opacity="0"/></linearGradient></defs><path d="M0.0 6.0 L14.7 13.7 L29.5 21.5 L44.2 25.3 L58.9 33.1 L73.7 36.9 L88.4 44.7 L103.2 48.5 L117.9 52.4 L132.6 56.3 L147.4 52.4 L162.1 60.1 L176.8 56.3 L191.6 64.0 L206.3 60.1 L221.1 52.4 L235.8 44.7 L250.5 33.1 L265.3 21.5 L280.0 9.9 L280 70 L0 70 Z" fill="url(#rg)"/><path d="M0.0 6.0 L14.7 13.7 L29.5 21.5 L44.2 25.3 L58.9 33.1 L73.7 36.9 L88.4 44.7 L103.2 48.5 L117.9 52.4 L132.6 56.3 L147.4 52.4 L162.1 60.1 L176.8 56.3 L191.6 64.0 L206.3 60.1 L221.1 52.4 L235.8 44.7 L250.5 33.1 L265.3 21.5 L280.0 9.9" fill="none" stroke="#ff4d4f" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+        </div>
+        <div class="mock">
+          <span class="mono">Race predictions</span>
+          <div class="rows">
+            <div><span>5K</span><b>22:41</b></div>
+            <div><span>10K</span><b>47:18</b></div>
+            <div><span>Half marathon</span><b>1:45:02</b></div>
+            <div><span>Marathon</span><b>3:41:30</b></div>
+          </div>
+        </div>
+        <div class="mock">
+          <span class="mono">Energy</span>
+          <div class="big">84<small>/ 100</small></div>
+          <p class="sub">Charged 61 overnight</p>
+        </div>
+        <div class="mock wide">
+          <span class="mono">VO2 max · 10 weeks</span>
+          <div class="big">48.9</div>
+          <svg viewBox="0 0 280 70" preserveAspectRatio="none" style="height:70px;margin-top:12px"><defs><linearGradient id="vg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4cc3ff" stop-opacity=".25"/><stop offset="1" stop-color="#4cc3ff" stop-opacity="0"/></linearGradient></defs><path d="M0.0 64.0 L31.1 57.6 L62.2 60.8 L93.3 47.9 L124.4 38.2 L155.6 31.8 L186.7 35.0 L217.8 22.1 L248.9 15.7 L280.0 6.0 L280 70 L0 70 Z" fill="url(#vg)"/><path d="M0.0 64.0 L31.1 57.6 L62.2 60.8 L93.3 47.9 L124.4 38.2 L155.6 31.8 L186.7 35.0 L217.8 22.1 L248.9 15.7 L280.0 6.0" fill="none" stroke="#4cc3ff" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+        </div>
+      </div>
+      <p class="legend">Example numbers. Your own pages show your own data.</p>
+    </div>
+  </section>
+
+  <section class="block" id="watches">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:26px">
+            <span class="eyebrow">Watches</span>
+            <h2>Straight from your watch</h2>
+            <p>The Android app talks to your watch directly over Bluetooth, built on <a href="https://gadgetbridge.org">Gadgetbridge</a>. You don't need the watch maker's app or account, so your watch data never passes through their servers.</p>
+          </div>
+          <div class="sources">
+            <div class="source"><span class="badge">OK</span><div><b>Garmin</b><small>Tested on a Venu 3. Activities, sleep, HRV, stress, Energy, steps and strength sets</small></div><span class="num">tested</span></div>
+            <div class="source"><span class="badge">EXP</span><div><b>Huawei and Honor</b><small>For example the Watch Fit 4. Stress and Energy are estimated from heart rate</small></div><span class="num">experimental</span></div>
+            <div class="source"><span class="badge">GB</span><div><b>Other Gadgetbridge watches</b><small>Many work partly. What a watch doesn't measure is left out</small></div><span class="num">partly</span></div>
+          </div>
+        </div>
+        <div class="aside">
+          <span class="eyebrow">Connectors</span>
+          <h3 style="font-size:24px;letter-spacing:-.03em;margin:12px 0 14px">Bring in what you already use</h3>
+          <p>Optional, read-only, and off until you set them up. PulseMatrix never writes to them.</p>
+          <ul class="ticks">
+            <li><b>Health Connect:</b> weight, body fat, food and workouts from other apps on your phone</li>
+            <li><b>Strava:</b> your activities with route, heart rate and power</li>
+            <li><b>Hevy:</b> strength workouts and sets</li>
+            <li><b>MacroMatrix:</b> your food diary and weight, from our private food diary</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block band" id="host">
+    <div class="wrap">
+      <div class="host">
+        <div>
+          <div class="section-head" style="margin-bottom:30px">
+            <span class="eyebrow">Host it yourself</span>
+            <h2>Your own PulseMatrix server</h2>
+            <p>Keep your history safe off the phone, and open PulseMatrix on a big screen. One server holds the whole family, and nobody sees anyone else's data.</p>
+          </div>
+          <ol class="steps">
+            <li><b>Get a computer that stays on</b>A home server, a NAS with Docker, a Raspberry Pi 4 or 5, or a small VPS.</li>
+            <li><b>Start it with one command</b>Then open the address from your home network, create your account and fill in your profile.</li>
+            <li><b>Connect your phone</b>In the app, choose "My own server", enter the same address and sign in once.</li>
+          </ol>
+        </div>
+        <div>
+          <pre class="code" aria-label="Commands to start your own server"><span class="code-head" aria-hidden="true"><i></i><i></i><i></i></span><span class="c"># on your server</span>
+<span class="p">$ </span>git clone https://github.com/Tanatloc/pulsematrix.git
+<span class="p">$ </span>cd pulsematrix
+<span class="p">$ </span>docker compose up -d
+
+<span class="c"># then open http://&lt;your server&gt;:8770</span></pre>
+          <ul class="ticks" style="margin-top:22px">
+            <li>The first account can only be made from your home network, and there is no open sign-up</li>
+            <li>From outside, sign-in only works over HTTPS (Caddy and Let's Encrypt built in), or use a VPN</li>
+            <li>5 wrong passwords and an address waits 15 minutes; passwords salted and hashed</li>
+            <li>Everything in one data folder: easy to back up</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="android">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The Android app</span>
+        <h2>One app instead of three</h2>
+        <p>The app pairs with your watch, syncs it on its own every 15 minutes, and shows PulseMatrix. Pick "On this phone" or "My own server" the first time you open it, and switch later in the settings.</p>
+      </div>
+      <div class="download">
+        <div class="dl-card">
+          <h3>Android</h3>
+          <p>Android 7 or newer, 64-bit phone. Not in the Play Store: install the APK, or let Obtainium keep it up to date from GitHub.</p>
+          <div class="ctas"><a class="btn btn-primary" href="https://github.com/Tanatloc/pulsematrix-android/releases/latest/download/PulseMatrix.apk">Download for Android</a><a class="btn" href="https://github.com/Tanatloc/pulsematrix-android/releases">All versions</a></div>
+        </div>
+        <div class="dl-card">
+          <h3>Browser</h3>
+          <p>Your own server comes with the full web app: open its address on your computer, tablet or phone. It keeps an offline copy, so the last pages still work without a connection.</p>
+          <div class="ctas"><a class="btn" href="#host">Set up a server</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block band" id="privacy">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Privacy</span>
+        <h2>We don't have your data. On purpose.</h2>
+        <p>PulseMatrix has no servers of its own, no accounts with us, no analytics and no ads. There is nothing to collect.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M10.6 6.1A9 9 0 0 1 21 12s-1 2-3 3.8M6.4 6.5C4.3 8 3 12 3 12s3.5 6 9 6c1.4 0 2.6-.3 3.7-.8"/></svg></span><h3>No telemetry</h3><p>No analytics, no crash reports sent home, no ads. The app only talks to your watch and, if you choose, your own server.</p></div>
+        <div class="card"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><h3>Your routes stay yours</h3><p>Map pictures come from OpenStreetMap through your server and are cached there. OpenStreetMap sees which map area is asked for, never your activity.</p></div>
+        <div class="card"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></span><h3>Delete means delete</h3><p>Uninstall the app, or remove the data folder on your server. There is no copy anywhere else.</p></div>
+      </div>
+      <div class="oss">
+        <div>
+          <b>Open source, so you can check</b>
+          <p>The app and the server are released under the GNU AGPL v3. The Android app is a fork of Gadgetbridge, which is AGPL too. Code: <a href="https://github.com/Tanatloc/pulsematrix">server</a> and <a href="https://github.com/Tanatloc/pulsematrix-android">Android app</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Do I still need my watch maker's app?</summary><p>No. PulseMatrix talks to the watch directly over Bluetooth. You can remove the watch maker's app, or turn it off, once PulseMatrix has your watch. Your old history can be imported from the export of your watch maker's account.</p></details>
+        <details><summary>Which watches work?</summary><p>Garmin watches (tested on a Venu 3) and Huawei and Honor watches (experimental, for example the Watch Fit 4). Other watches that Gadgetbridge supports may work partly. Pages for things your watch doesn't measure are left out.</p></details>
+        <details><summary>Is it free?</summary><p>Yes. PulseMatrix is free and open source. There is no subscription and nothing to unlock.</p></details>
+        <details><summary>Where is my data?</summary><p>On your phone, or on the server you run yourself. PulseMatrix has no servers of its own, so we never receive your data.</p></details>
+        <details><summary>Can my family use my server?</summary><p>Yes. The first account is the admin and adds the others with a temporary password. Everyone has their own data, settings and connectors; nobody sees anyone else's, the admin neither.</p></details>
+        <details><summary>Can I reach my server from outside my home?</summary><p>Yes: with a domain name and HTTPS (Caddy gets a free certificate for you), or through a VPN like WireGuard or Tailscale, so nothing is opened on your router.</p></details>
+        <details><summary>Is it accurate?</summary><p>PulseMatrix uses what your watch measures and published methods for load, readiness and VO2 max. Numbers can differ from the watch maker's own app. It is not medical advice.</p></details>
+        <details><summary>Why is it not in the Play Store?</summary><p>Like Gadgetbridge, which it is built on, PulseMatrix is shared directly instead of through a store. Download the APK from GitHub, or use Obtainium so updates arrive on their own.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <span class="eyebrow">PulseMatrix</span>
+      <h2>Keep training.<br>Stop sharing.</h2>
+      <p>Everything your watch knows, on hardware you own. No account with us, nothing to cancel.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#host">Host it yourself</a>
+        <a class="btn" href="#faq">Read the FAQ</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark"><svg viewBox="56 96 416 352" aria-hidden="true"><defs><radialGradient id="pg2"><stop offset="0" stop-color="#ff3b4f" stop-opacity=".6"/><stop offset="1" stop-color="#ff3b4f" stop-opacity="0"/></radialGradient></defs><circle cx="428" cy="272" r="78" fill="url(#pg2)"/><path d="M84 272h92l38-100 62 196 50-140 26 44h76" fill="none" stroke="#f5f5f7" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><circle cx="428" cy="272" r="24" fill="#ff3b4f"/></svg></span>PulseMatrix</a>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="#host">Host it yourself</a>
+      <a href="https://macromatrix.eu">MacroMatrix</a>
+    </nav>
+    <span class="right">© 2026 VanoWeb · not medical advice · not affiliated with any watch maker</span>
+  </div>
+</footer>
+</body>
+</html>

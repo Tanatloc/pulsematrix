@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · PulseMatrix</title>
+<meta name="description" content="PulseMatrix has no servers of its own and collects nothing. What stays where, and what leaves your device.">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Geist-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="PulseMatrix, home">
+      <span class="logo-mark"><svg viewBox="56 96 416 352" aria-hidden="true"><defs><radialGradient id="pg"><stop offset="0" stop-color="#ff3b4f" stop-opacity=".6"/><stop offset="1" stop-color="#ff3b4f" stop-opacity="0"/></radialGradient></defs><circle cx="428" cy="272" r="78" fill="url(#pg)"/><path d="M84 272h92l38-100 62 196 50-140 26 44h76" fill="none" stroke="#f5f5f7" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><circle cx="428" cy="272" r="24" fill="#ff3b4f"/></svg></span>
+      PulseMatrix
+    </a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="/#your-data">Your data</a>
+      <a href="/#features">Features</a>
+      <a href="/#watches">Watches</a>
+      <a href="/#host">Host it yourself</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-small" href="/#host">Get started</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc">
+    <span class="eyebrow">Privacy</span>
+    <h1>Privacy</h1>
+    <p class="meta">Version of 27 November 2026</p>
+
+    <div class="box pick">
+      <p style="margin:0"><b>In short.</b> PulseMatrix has no servers of its own, no accounts with us, no analytics and no ads. We never receive your data.</p>
+    </div>
+
+    <h2>Where your data lives</h2>
+    <ul>
+      <li><b>On your phone:</b> only on your phone, inside the app.</li>
+      <li><b>On your own server:</b> on the server you choose. The app sends your watch data there and nowhere else.</li>
+    </ul>
+
+    <h2>Your account on your server</h2>
+    <p>Your own server asks for a name and a password. The password is stored only on that server, salted and hashed; the phone and browser keep a sign-in cookie, not the password. When a server holds several people, each has their own database and files. The person running the server can technically read them on disk, as with any server, but PulseMatrix never shows one person's data to another.</p>
+
+    <h2>What leaves your device or server</h2>
+    <ul>
+      <li><b>Map tiles:</b> to draw your routes, the server (or, on your phone, the app) downloads map pictures from OpenStreetMap. OpenStreetMap sees an IP address and which map area is requested, not your activities.</li>
+      <li><b>Connectors you switch on yourself</b> (Health Connect, Strava, Hevy, MacroMatrix): PulseMatrix signs in with the key or account you enter and only reads from them.</li>
+      <li>Nothing else. There is no telemetry.</li>
+    </ul>
+
+    <h2>Your watch</h2>
+    <p>PulseMatrix talks to your watch directly over Bluetooth, through Gadgetbridge. It does not need the watch maker's app or account.</p>
+
+    <h2>Deleting</h2>
+    <p>Uninstall the app (on your phone) or delete the data folder on your server. There is no copy anywhere else.</p>
+
+    <h2>This website</h2>
+    <p>This website uses no cookies, no analytics and no third-party scripts.</p>
+
+    <h2>Questions</h2>
+    <p>Email <a href="mailto:privacy@macromatrix.eu">privacy@macromatrix.eu</a>.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark"><svg viewBox="56 96 416 352" aria-hidden="true"><defs><radialGradient id="pg2"><stop offset="0" stop-color="#ff3b4f" stop-opacity=".6"/><stop offset="1" stop-color="#ff3b4f" stop-opacity="0"/></radialGradient></defs><circle cx="428" cy="272" r="78" fill="url(#pg2)"/><path d="M84 272h92l38-100 62 196 50-140 26 44h76" fill="none" stroke="#f5f5f7" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><circle cx="428" cy="272" r="24" fill="#ff3b4f"/></svg></span>PulseMatrix</a>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="/#host">Host it yourself</a>
+      <a href="https://macromatrix.eu">MacroMatrix</a>
+    </nav>
+    <span class="right">© 2026 VanoWeb · not medical advice · not affiliated with any watch maker</span>
+  </div>
+</footer>
+</body>
+</html>
