@@ -214,7 +214,7 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 14.5px; min-w
 @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
 
 /* ---------- self-hosting */
-.host { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; }
+.host { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 48px; align-items: start; }
 .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 22px; counter-reset: s; }
 .steps li { counter-increment: s; position: relative; padding-left: 52px; color: var(--ink-2); font-size: 15.5px; }
 .steps li b { display: block; color: var(--ink); font-size: 17px; letter-spacing: -.02em; margin-bottom: 2px; }
@@ -225,7 +225,7 @@ pre.code .c { color: var(--ink-3); }
 pre.code .p { color: var(--accent); user-select: none; }
 .code-head { display: flex; gap: 7px; margin-bottom: 14px; }
 .code-head i { width: 10px; height: 10px; border-radius: 50%; background: var(--surface-3); }
-@media (max-width: 860px) { .host { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .host { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- plans */
 .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -358,4 +358,21 @@ details.more summary { cursor: pointer; color: var(--ink-2); font-size: 14.5px; 
 @media (max-width: 860px) {
   .flow { grid-template-columns: 1fr; }
   .flow li + li::after { left: 40px; top: -12px; transform: rotate(135deg); }
+}
+
+/* chart gallery under the features */
+.gallery-head { margin: 64px 0 30px; padding-top: 48px; border-top: 1px solid var(--line); }
+.gallery-head h3 { font-size: 30px; line-height: 1.12; letter-spacing: -.035em; margin: 12px 0 14px; }
+.gallery-head p { color: var(--ink-2); font-size: 16.5px; margin: 0; max-width: 640px; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.gallery figure { margin: 0; display: flex; flex-direction: column; gap: 16px; }
+.gallery .phone { position: relative; width: 100%; box-sizing: border-box; border-radius: 34px; padding: 6px; }
+.gallery .phone img { border-radius: 28px; }
+.gallery figcaption { font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+.gallery figcaption b { display: block; color: var(--ink); font-weight: 600; font-size: 16px; letter-spacing: -.02em; margin-bottom: 2px; }
+@media (max-width: 900px) {
+  .gallery { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 220px; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin: 0 -22px; padding: 0 22px 12px; scrollbar-width: none; }
+  .gallery::-webkit-scrollbar { display: none; }
+  .gallery figure { scroll-snap-align: start; }
 }
