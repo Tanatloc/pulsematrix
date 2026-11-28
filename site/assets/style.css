@@ -361,8 +361,9 @@ details.more summary { cursor: pointer; color: var(--ink-2); font-size: 14.5px; 
 }
 
 /* chart gallery under the features */
-.gallery-head { margin: 64px 0 30px; padding-top: 48px; border-top: 1px solid var(--line); }
-.gallery-head h3 { font-size: 30px; line-height: 1.12; letter-spacing: -.035em; margin: 12px 0 14px; }
+.gallery-head { margin: 0 0 30px; }
+.gallery + .feature { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 56px; }
+.gallery-head h3 { font-size: 24px; line-height: 1.15; letter-spacing: -.03em; margin: 0 0 10px; }
 .gallery-head p { color: var(--ink-2); font-size: 16.5px; margin: 0; max-width: 640px; }
 .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .gallery figure { margin: 0; display: flex; flex-direction: column; gap: 16px; }
